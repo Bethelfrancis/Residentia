@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* green: #00201E */
+/* lemon: #E6FF44 */
+
+@theme {
+    --color-green: #00201E;
+    --color-lemon: #E6FF44;
+    --color-black: #353535;
+    --color-wheat: #FCFCFC;
+}
